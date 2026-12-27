@@ -37,6 +37,15 @@ You can explore the result with two cups, a timer, and tea you already own.
 
 ## Try it: two cups, one change {#try-it-two-cups-one-change}
 
+<!-- lesson-illustration:brewing-two-cups:start -->
+```{=html}
+<figure class="tea-lesson-figure" data-lesson-illustration="brewing-two-cups">
+  <img src="../../assets/lesson-illustrations/brewing-two-cups.svg" width="240" height="136" alt="Two identical cups brewed from the same tea leaves, one steeped shorter with lighter liquor and one steeped longer with deeper amber liquor." loading="lazy" decoding="async">
+  <figcaption>Same leaves, same cup size, one change: a shorter and a longer steep produce different cups without making either one automatically better.</figcaption>
+</figure>
+```
+<!-- lesson-illustration:brewing-two-cups:end -->
+
 For this comparison, use a tea whose packet gives a steeping time of a few minutes. You will make one cup at that time and another **two minutes longer**. These are comparison settings, not a claim about the best recipe for every tea.
 
 1. **Set up a fair pair.** Use two similar mugs, equal portions of the same tea, and the same measured amount of water. Two matching tea bags are convenient; with loose leaves, weigh equal portions and use two similar infusers.
