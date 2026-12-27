@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 272" width="480" height="272">
+  <g id="card-bg">
+    <rect x="2" y="2" width="476" height="268" rx="28" fill="#e8ecdf" stroke="#466356" stroke-width="3"/>
+    <ellipse cx="142" cy="234" rx="82" ry="11" fill="#d1dbc6"/>
+    <ellipse cx="338" cy="234" rx="82" ry="11" fill="#d1dbc6"/>
+  </g>
+
+  <g id="shared-leaves">
+    <ellipse cx="240" cy="48" rx="34" ry="12" fill="#faf5e8" stroke="#384d43" stroke-width="2.4"/>
+    <path d="M220 47 Q229 36 241 42 Q233 52 220 47 Z" fill="#606747" stroke="#384d43" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M238 48 Q248 37 260 44 Q251 54 238 48 Z" fill="#7d8a61" stroke="#384d43" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M230 51 Q240 43 250 50 Q240 56 230 51 Z" fill="#8fa072" stroke="#384d43" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M214 58 Q186 72 162 94" fill="none" stroke="#6f8275" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+    <path d="M266 58 Q294 72 318 94" fill="none" stroke="#6f8275" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  </g>
+
+  <g id="cup-a-vessel">
+    <path d="M188 148 C218 141 218 196 184 192 L184 181 C204 184 205 154 187 158 Z" fill="#dfe6d4" stroke="#384d43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M94 134 L101 208 Q104 224 142 224 Q180 224 183 208 L190 134 Z" fill="#f5f3e8" stroke="#384d43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="142" cy="134" rx="48" ry="10.5" fill="#faf8ef" stroke="#384d43" stroke-width="2.8"/>
+    <ellipse cx="142" cy="135" rx="42" ry="7" fill="#eceade" stroke="none"/>
+    <path d="M106 151 L110 204 Q112 210 118 213" fill="none" stroke="#fffdf7" stroke-width="3.6" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <g id="cup-a-liquor">
+    <path d="M101.5 163 L106 205 Q109 218 142 218 Q175 218 178 205 L182.5 163 Z" fill="#ebd69b" opacity="0.68"/>
+    <ellipse cx="142" cy="163" rx="40.5" ry="7.5" fill="#e5c87e" stroke="#c8a85e" stroke-width="1.4"/>
+    <ellipse cx="137" cy="162" rx="20" ry="2.8" fill="#f6e7bb" opacity="0.55"/>
+    <path d="M129 196 Q126 187 131 178 M153 195 Q156 186 151 178" fill="none" stroke="#b9934c" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="3 4" opacity="0.68"/>
+    <circle cx="137" cy="177" r="2" fill="#c79e54" opacity="0.72"/>
+    <circle cx="150" cy="174" r="1.8" fill="#c79e54" opacity="0.68"/>
+  </g>
+
+  <g id="cup-a-leaves">
+    <path d="M116 206 Q126 195 140 201 Q130 212 116 206 Z" fill="#687650" stroke="#384d43" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M142 203 Q155 194 168 203 Q156 212 142 203 Z" fill="#7d8c61" stroke="#384d43" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M128 211 Q142 202 156 211 Q142 218 128 211 Z" fill="#556241" stroke="#384d43" stroke-width="1.7" stroke-linejoin="round"/>
+  </g>
+
+  <g id="cup-a-steam">
+    <path d="M132 116 C125 106 139 97 132 85" fill="none" stroke="#85978b" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M152 116 C145 106 159 97 152 85" fill="none" stroke="#85978b" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <g id="cup-a-timer">
+    <rect x="44" y="54" width="16" height="7" rx="2.5" fill="#b67b5b" stroke="#384d43" stroke-width="2"/>
+    <path d="M52 61 V68" fill="none" stroke="#384d43" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="52" cy="95" r="27" fill="#faf5e8" stroke="#384d43" stroke-width="2.6"/>
+    <path d="M52 95 L52 73 A22 22 0 0 1 70 83 Z" fill="#e5c87e" opacity="0.8"/>
+    <path d="M52 72 V76 M52 114 V118 M29 95 H33 M71 95 H75" fill="none" stroke="#384d43" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M52 95 V76" fill="none" stroke="#384d43" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M52 95 L66 86" fill="none" stroke="#b67b5b" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="52" cy="95" r="3" fill="#b67b5b" stroke="#384d43" stroke-width="1.6"/>
+  </g>
+
+  <g id="cup-b-vessel">
+    <path d="M384 148 C414 141 414 196 380 192 L380 181 C400 184 401 154 383 158 Z" fill="#dfe6d4" stroke="#384d43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M290 134 L297 208 Q300 224 338 224 Q376 224 379 208 L386 134 Z" fill="#f5f3e8" stroke="#384d43" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="338" cy="134" rx="48" ry="10.5" fill="#faf8ef" stroke="#384d43" stroke-width="2.8"/>
+    <ellipse cx="338" cy="135" rx="42" ry="7" fill="#eceade" stroke="none"/>
+    <path d="M302 151 L306 204 Q308 210 314 213" fill="none" stroke="#fffdf7" stroke-width="3.6" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <g id="cup-b-liquor">
+    <path d="M297.5 163 L302 205 Q305 218 338 218 Q371 218 374 205 L378.5 163 Z" fill="#c98444" opacity="0.74"/>
+    <path d="M300 184 L302 205 Q305 218 338 218 Q371 218 374 205 L376 184 Q358 190 338 185 Q318 180 300 184 Z" fill="#a8622e" opacity="0.64"/>
+    <ellipse cx="338" cy="163" rx="40.5" ry="7.5" fill="#b87339" stroke="#8f5425" stroke-width="1.4"/>
+    <ellipse cx="333" cy="162" rx="20" ry="2.8" fill="#dba067" opacity="0.45"/>
+    <path d="M319 195 Q315 185 322 176 M338 192 Q342 182 336 173 M356 195 Q360 185 353 176" fill="none" stroke="#7d461d" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="3 4" opacity="0.78"/>
+    <circle cx="325" cy="174" r="2.2" fill="#8f5022" opacity="0.8"/>
+    <circle cx="344" cy="171" r="2.1" fill="#8f5022" opacity="0.8"/>
+    <circle cx="353" cy="180" r="1.9" fill="#7d461d" opacity="0.75"/>
+    <circle cx="315" cy="181" r="1.9" fill="#7d461d" opacity="0.75"/>
+  </g>
+
+  <g id="cup-b-leaves">
+    <path d="M310 206 Q321 193 338 200 Q326 213 310 206 Z" fill="#556241" stroke="#384d43" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M339 202 Q354 192 369 203 Q355 213 339 202 Z" fill="#687650" stroke="#384d43" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M322 211 Q338 201 354 211 Q338 219 322 211 Z" fill="#465236" stroke="#384d43" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M328 197 Q335 186 347 191 Q341 201 328 197 Z" fill="#728057" stroke="#384d43" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+
+  <g id="cup-b-steam">
+    <path d="M324 116 C317 105 331 95 324 82" fill="none" stroke="#6a7f72" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M338 112 C330 99 346 88 338 73" fill="none" stroke="#536b5e" stroke-width="2.7" stroke-linecap="round"/>
+    <path d="M352 116 C345 105 359 95 352 82" fill="none" stroke="#6a7f72" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <g id="cup-b-timer">
+    <rect x="420" y="54" width="16" height="7" rx="2.5" fill="#b67b5b" stroke="#384d43" stroke-width="2"/>
+    <path d="M428 61 V68" fill="none" stroke="#384d43" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="428" cy="95" r="27" fill="#faf5e8" stroke="#384d43" stroke-width="2.6"/>
+    <path d="M428 95 L428 73 A22 22 0 1 1 407 102 Z" fill="#cc9349" opacity="0.72"/>
+    <path d="M428 72 V76 M428 114 V118 M405 95 H409 M447 95 H451" fill="none" stroke="#384d43" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M428 95 V76" fill="none" stroke="#384d43" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M428 95 L411 101" fill="none" stroke="#b67b5b" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="428" cy="95" r="3" fill="#b67b5b" stroke="#384d43" stroke-width="1.6"/>
+  </g>
+</svg>

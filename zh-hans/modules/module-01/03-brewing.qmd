@@ -71,6 +71,15 @@ lang: zh-Hans
 
 ## 同一杯茶，不同的萃取条件
 
+<!-- lesson-illustration:brewing-two-cups:start -->
+```{=html}
+<figure class="tea-lesson-figure" data-lesson-illustration="brewing-two-cups">
+  <img src="../../../assets/lesson-illustrations/brewing-two-cups.svg" width="240" height="136" alt="两只相同的茶杯冲泡同一份茶叶，一杯浸泡较短、茶汤较浅，另一杯浸泡较长、茶汤较深。" loading="lazy" decoding="async">
+  <figcaption>同一份茶叶、同样的杯子，只改变浸泡时间这一项，两杯茶汤就会不同；哪一杯更好喝，取决于个人口味。</figcaption>
+</figure>
+```
+<!-- lesson-illustration:brewing-two-cups:end -->
+
 咖啡因、茶氨酸和 EGCG 都可能进入茶汤，但它们在不同茶叶和冲泡条件下的变化，不能简化成固定的先后顺序。味道变浓也不等于某一种成分的含量已知。[^3][^4]
 
 茶包在水中放十秒与放几分钟，颜色、味道和口感可能不同。记录茶叶用量、水量、起始温度与时间，才知道下一次要比较什么。
