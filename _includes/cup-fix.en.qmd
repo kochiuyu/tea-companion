@@ -1,0 +1,20 @@
+```{=html}
+<div class="tea-symptoms">
+<details id="cup-bitter" name="tea-symptom">
+  <summary>Too bitter</summary>
+  <p>Steep for less time on your next try. Keep the tea, water amount and temperature the same. Taste again before changing anything else.</p>
+</details>
+<details id="cup-weak" name="tea-symptom">
+  <summary>Too weak</summary>
+  <p>Try a slightly longer steep. Keep the tea, water amount and temperature the same, then compare the flavour.</p>
+</details>
+<details id="cup-cloudy" name="tea-symptom">
+  <summary>Cloudy</summary>
+  <p>Look for fine bits of leaf. If you see any, let them settle or strain them out. Cloudiness alone cannot tell you the grade.</p>
+</details>
+<details id="cup-second" name="tea-symptom">
+  <summary>Second steep tastes different</summary>
+  <p>When you steep the same leaves again, compare the aroma and taste. The second cup can differ even if you keep the brewing time the same.</p>
+</details>
+</div>
+```

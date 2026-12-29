@@ -1,0 +1,323 @@
+/* The front page, language controls, kitchen guide and two-cup worksheet. */
+:root {
+  --tea-ink: #173e33;
+  --tea-muted: #435b51;
+  --tea-clay: #923f20;
+  --tea-paper: #fcfaf3;
+  --tea-rule: #bcc9b9;
+  --tea-sage: #e8efe3;
+  --tea-wash: #f4efdf;
+  --tea-book: Georgia, "Noto Serif HK", "Noto Serif SC", "Songti TC", SimSun, serif;
+  --tea-body: system-ui, "Segoe UI", "Microsoft JhengHei", "Microsoft YaHei", sans-serif;
+}
+
+/* Quarto owns the menu, its keyboard handling and search. */
+#quarto-header .navbar {
+  background: var(--tea-ink);
+  --bs-navbar-color: #f5f3e8;
+  --bs-navbar-hover-color: #ffe3ac;
+  --bs-navbar-active-color: #fff;
+  --bs-navbar-brand-color: var(--tea-paper);
+  --bs-navbar-brand-hover-color: #fff;
+}
+#quarto-header .navbar-brand {
+  font: 600 1.28rem/1.25 var(--tea-book);
+  letter-spacing: -.025em;
+}
+#quarto-header .navbar-brand::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.2em;
+  margin-right: .34em;
+  vertical-align: -.22em;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 30' fill='none' stroke-linecap='round'%3E%3Cpath d='M4 23Q-3 5 22 2Q26 21 4 23' fill='%23d7e4b8'/%3E%3Cpath d='M4 23Q9 15 18 9' stroke='%23173e33' stroke-width='1.6'/%3E%3Cpath d='M2 27Q10 22 23 25' stroke='%23e0a349' stroke-width='2.6'/%3E%3C/svg%3E");
+}
+#quarto-header .navbar :focus-visible { outline: 3px solid #e0a349; outline-offset: 2px; }
+#quarto-header #quarto-search .aa-SubmitIcon { color: var(--tea-paper); fill: currentColor; }
+#quarto-header .navbar-toggler-icon { filter: brightness(0) invert(1); }
+#quarto-header .dropdown-menu :focus-visible { outline-color: var(--tea-clay); outline-offset: -3px; }
+#quarto-header .dropdown-menu [aria-current="page"] { background: var(--tea-sage); color: var(--tea-ink); }
+main .lang-switcher {
+  font: 600 .86rem/1.45 var(--tea-body);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--tea-rule);
+  padding: 0 0 .3rem;
+  margin: 0 0 1.2rem;
+  color: var(--tea-muted);
+}
+main .lang-switcher p { margin: 0; }
+main .lang-switcher a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: .35rem .65rem;
+  border-radius: .48rem;
+  color: var(--tea-ink);
+  text-decoration: none;
+}
+main .lang-switcher a:hover { background: var(--tea-wash); }
+main .lang-switcher a[aria-current="page"] { background: var(--tea-ink); color: var(--tea-paper); }
+.tea-home main .lang-switcher { margin-bottom: 0; }
+.tea-home main .lang-switcher p { text-align: right; }
+.tea-home main .lang-switcher strong { float: left; line-height: 44px; }
+.tea-home { background: var(--tea-paper); }
+/* Keep Quarto's page title for search and the browser tab. The hero supplies the H1. */
+.tea-home #title-block-header { display: none; }
+.tea-home main.content { margin-top: .65rem; }
+.tea-start, .tea-symptoms, .tea-tasting, .tea-question {
+  font-family: var(--tea-body);
+  color: var(--tea-ink);
+}
+.tea-start { margin: 0 0 2.5rem; }
+.tea-start p, .tea-symptoms p { margin: 0; }
+.tea-start details, .tea-symptoms details { margin: 0; }
+.tea-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 28%;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 0 .95rem;
+}
+.tea-intro h1 {
+  font: 400 clamp(2.4rem, 5.1vw, 3.75rem)/1.08 var(--tea-book);
+  color: var(--tea-ink);
+  letter-spacing: -.047em;
+  margin: .45rem 0 .62rem;
+  text-wrap: balance;
+}
+.tea-intro:lang(zh) h1 {
+  text-wrap: wrap;
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.26;
+  letter-spacing: 0;
+}
+.tea-intro:lang(zh) span { display: inline-block; max-width: 100%; }
+.tea-overline, .tea-start h2.tea-beyond {
+  font: 750 .76rem/1.45 var(--tea-body);
+  text-transform: uppercase;
+  color: var(--tea-clay);
+  letter-spacing: .13em;
+}
+.tea-intro p:last-child {
+  max-width: 30em;
+  line-height: 1.5;
+  color: var(--tea-muted);
+  text-wrap: pretty;
+}
+.tea-intro img { display: block; width: 100%; height: auto; max-height: 205px; }
+.tea-actions { border-top: 2px solid var(--tea-ink); }
+.tea-actions > p, .tea-actions > details, .tea-explore-side > * {
+  border-bottom: 1px solid var(--tea-rule);
+}
+.tea-start .tea-choice {
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr) 2rem;
+  gap: .5rem;
+  padding: 1rem .8rem 1rem .2rem;
+  align-items: center;
+  color: var(--tea-ink);
+  text-decoration: none;
+}
+.tea-number { font: italic 1.12rem var(--tea-book); color: var(--tea-clay); text-align: center; }
+.tea-label { display: block; font: 400 1.7rem/1.2 var(--tea-book); letter-spacing: -.025em; }
+.tea-label:lang(zh) { font-size: 1.45rem; line-height: 1.4; letter-spacing: 0; }
+.tea-hint { display: block; color: var(--tea-muted); font-size: .9rem; line-height: 1.45; margin-top: .18rem; }
+.tea-start summary, .tea-symptoms summary { cursor: pointer; list-style: none; }
+.tea-start summary::-webkit-details-marker, .tea-symptoms summary::-webkit-details-marker { display: none; }
+.tea-start .tea-choice::after, .tea-start .tea-direct::after, .tea-start summary::after, .tea-symptoms summary::after {
+  color: var(--tea-clay);
+  font: 400 1.35rem/1 var(--tea-body);
+  justify-self: end;
+  content: "+";
+  content: "+" / "";
+}
+.tea-start a.tea-choice::after, .tea-start .tea-direct::after { content: "→"; content: "→" / ""; }
+.tea-start details[open] > summary::after, .tea-symptoms details[open] > summary::after {
+  content: "−";
+  content: "−" / "";
+}
+.tea-start .tea-choice:hover, .tea-start .tea-direct:hover, .tea-start details[open] > summary,
+.tea-start summary:hover, .tea-symptoms summary:hover { background-color: var(--tea-wash); }
+.tea-start h2.tea-beyond { margin: 1.95rem 0 .7rem; padding: 0; border: 0; }
+.tea-explore { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
+.tea-explore-side { border-top: 1px solid var(--tea-ink); }
+.tea-explore summary, .tea-explore .tea-direct, .tea-symptoms summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  padding: .58rem .4rem;
+  min-height: 3.25rem;
+  text-decoration: none;
+  font-weight: 650;
+  color: var(--tea-ink);
+}
+.tea-explore details[open] { background: var(--tea-wash); }
+.tea-explore ol { margin: 0 .9rem; padding: .4rem 0 .2rem 1.35rem; font-size: .93rem; }
+.tea-explore ol li + li { margin-top: .65rem; }
+.tea-start .tea-pilot-link {
+  border: 0;
+  border-top: 1px solid var(--tea-rule);
+  padding: .8rem .1rem;
+  background: transparent;
+  border-radius: 0;
+  margin: 0 .8rem;
+  font-size: .93rem;
+}
+.tea-start .tea-pilot-link p + p { margin-top: .35rem; }
+.tea-start .tea-pilot-link a, .tea-reference-links a, .tea-start .tea-more, .tea-jump {
+  color: var(--tea-ink);
+  font-weight: 600;
+  text-underline-offset: .2em;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: .42rem;
+}
+.tea-start .tea-pilot-link p:last-child {
+  display: flex;
+  font-size: 0;
+  flex-direction: column;
+}
+.tea-start .tea-pilot-link p:last-child a { font-size: .9rem; }
+.tea-start .tea-more { margin: .25rem .85rem .75rem; }
+.tea-start .tea-fix[open] { background: var(--tea-sage); }
+.tea-start .tea-fix .tea-more { margin-left: 4.5rem; }
+.tea-reference-links { padding-top: .55rem; }
+.tea-reference-links p { font-size: 0; display: flex; flex-wrap: wrap; gap: 0 1.35rem; }
+.tea-reference-links a { font-size: .86rem; color: var(--tea-muted); font-weight: 500; }
+.tea-jump { margin-bottom: .8rem; }
+.tea-question { font: 400 1.75rem/1.3 var(--tea-book); border: 0; margin-top: 1.25rem; }
+.tea-symptoms { padding: .4rem 1.2rem 1rem; background: var(--tea-sage); margin: 0 0 1.5rem; }
+.tea-fix .tea-symptoms { margin: 0; padding: .35rem 1.2rem 0 4.5rem; }
+.tea-symptoms details { border-bottom: 1px solid var(--tea-rule); }
+.tea-symptoms summary { padding-inline: 0; min-height: 3rem; }
+.tea-symptoms p { max-width: 62ch; padding: .3rem .75rem 1rem 0; color: #253c34; line-height: 1.6; }
+:is(.tea-start, .tea-symptoms, .tea-tasting, main .lang-switcher) :focus-visible, .tea-jump:focus-visible {
+  outline: 3px solid var(--tea-clay);
+  outline-offset: 2px;
+}
+:is(.tea-start, .tea-symptoms) details, .tea-question, .tea-tasting, #try-it-two-cups-one-change {
+  scroll-margin-top: 5.5rem;
+}
+
+@media (max-width: 991.98px) {
+  #quarto-header .navbar-brand { font-size: 1.05rem; margin: 0; }
+  #quarto-header .navbar-toggler { min-width: 44px; min-height: 44px; margin-right: 0; }
+  #quarto-header .navbar-brand-container { max-width: calc(100% - 90px); }
+  #quarto-header #quarto-search { margin-left: 0; }
+}
+@media (max-width: 680px) {
+  /* Eleven default gutters in Quarto's twelve-column grid can exceed a small phone. */
+  main.content .grid { column-gap: .65rem; }
+  main .lang-switcher strong { display: none; }
+  .tea-home main .lang-switcher p, main .lang-switcher p {
+    display: flex;
+    gap: .15rem;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    font-size: 0;
+  }
+  main .lang-switcher a { font-size: .81rem; padding-inline: .38rem; }
+  .tea-home main.content { margin-top: .35rem; }
+  .tea-intro { grid-template-columns: minmax(0, 1fr) 27%; gap: .4rem; padding: 1.2rem 0 1.25rem; }
+  .tea-intro h1 { font-size: clamp(2.1rem, 10.8vw, 2.75rem); }
+  .tea-intro:lang(zh) h1 { font-size: clamp(1.78rem, 8.2vw, 2.5rem); }
+  .tea-intro p:last-child { font-size: .9rem; }
+  .tea-start .tea-choice { grid-template-columns: 1.85rem minmax(0, 1fr) 1.45rem; gap: .4rem; padding: .9rem .2rem .9rem 0; }
+  .tea-number { font-size: .93rem; }
+  .tea-label { font-size: 1.42rem; }
+  .tea-label:lang(zh) { font-size: 1.22rem; }
+  .tea-hint { font-size: .84rem; }
+  .tea-symptoms, .tea-fix .tea-symptoms { padding: .25rem .85rem .65rem; }
+  .tea-start .tea-fix .tea-more { margin-left: .85rem; }
+  .tea-explore { display: block; }
+  .tea-explore-side + .tea-explore-side { border-top: 0; }
+  .tea-explore summary, .tea-explore .tea-direct { font-size: .95rem; }
+}
+@media (max-width: 365px) {
+  #quarto-header .navbar-brand { font-size: 1rem; }
+  #quarto-header .navbar-brand::before { display: none; }
+  .tea-start .tea-choice { grid-template-columns: 1.3rem minmax(0, 1fr) 1.15rem; gap: .35rem; }
+  .tea-label { font-size: 1.28rem; }
+  .tea-label:lang(zh) { font-size: 1.08rem; }
+  main .lang-switcher a { font-size: .78rem; padding-inline: .3rem; }
+  .tea-intro { grid-template-columns: minmax(0, 1fr) 24%; padding: .8rem 0 .85rem; }
+  .tea-start .tea-choice { padding-block: .68rem; }
+}
+@media (max-width: 680px) and (max-height: 630px) {
+  /* Keep every action and its hint visible on a short phone. */
+  .tea-intro p:last-child { display: none; }
+}
+
+/* The original four tasting questions also work on paper without JavaScript. */
+.tea-tasting {
+  padding: 1.1rem;
+  background: var(--tea-paper);
+  border-top: 3px solid var(--tea-ink);
+  margin: 1.5rem 0;
+}
+.tea-tasting p:first-child { margin-bottom: .45rem; font: 400 1.5rem/1.25 var(--tea-book); }
+.tea-tasting-note { color: var(--tea-muted); font-size: .92rem; }
+.tea-tasting table.table {
+  width: 100%;
+  display: table;
+  table-layout: fixed;
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--tea-ink);
+  font-size: .92rem;
+}
+.tea-tasting :is(td, th) {
+  width: 33.333%;
+  padding: .55rem .38rem;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+.tea-tasting textarea {
+  display: block;
+  width: 100%;
+  min-height: 4rem;
+  border: 1px solid #718778;
+  border-radius: .35rem;
+  font: 400 1rem/1.4 var(--tea-body);
+  color: var(--tea-ink);
+  background: #fff;
+  padding: .5rem;
+  resize: vertical;
+}
+.tea-tasting p:has(> a[href="#try-it-two-cups-one-change"]) {
+  display: inline-block;
+  margin: 0 1rem .5rem 0;
+}
+.tea-tasting a { color: var(--tea-ink); text-underline-offset: .2em; }
+.tea-save {
+  font: 600 .94rem/1.35 var(--tea-body);
+  background: var(--tea-ink);
+  color: #fff;
+  padding: .55rem .95rem;
+  border: 0;
+  border-radius: .35rem;
+  min-height: 44px;
+}
+.tea-save:disabled { color: #52605a; background: #e1e6df; }
+.tea-save:enabled:hover { background: var(--tea-clay); }
+@media (max-width: 580px) {
+  .tea-tasting { padding: .85rem .65rem; }
+  .tea-tasting table.table { display: block; overflow: visible; }
+  .tea-tasting :is(thead, tbody) { display: block; }
+  .tea-tasting tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tea-tasting :is(td, th) { width: auto; padding: .35rem; }
+  .tea-tasting th:first-child { display: none; }
+  .tea-tasting td:first-child { grid-column: 1 / -1; border: 0; padding-top: .9rem; }
+  .tea-tasting td[colspan="2"] { grid-column: 1 / -1; }
+  .tea-tasting tbody td:not(:first-child) { min-height: 3rem; padding-bottom: .75rem; }
+  .tea-tasting textarea { padding: .35rem; }
+}
+@media print {
+  .tea-tasting-note, .tea-save, .tea-jump { display: none; }
+  .tea-tasting tr { break-inside: avoid; }
+  .tea-tasting td { height: 3rem; }
+}

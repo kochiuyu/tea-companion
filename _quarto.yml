@@ -123,6 +123,8 @@ website:
   search: true
   back-to-top-navigation: true
   navbar:
+    background: "#173e33"
+    foreground: "#fcfaf3"
     left:
       - text: Home
         href: index.qmd
@@ -171,7 +173,9 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      - cosmo
+      - assets/tea-theme.scss
     css:
       - assets/tea-compound-illustrations.css
       - assets/tea-brewing-illustrations.css
@@ -183,9 +187,11 @@ format:
       - assets/tea-history-figures.css
       - assets/tea-name-gallery.css
       - assets/tea-label-detective.css
+      - assets/tea-guide.css
     toc: true
     footnotes-hover: true
     reference-location: document
     include-after-body:
       - assets/lang-nav.html
       - assets/tea-interactions.html
+      - assets/tea-guide.html

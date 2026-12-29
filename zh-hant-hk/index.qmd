@@ -1,9 +1,69 @@
 ---
-title: "茶伴侶"
+pagetitle: "茶伴侶"
 lang: zh-Hant-HK
+toc: false
+body-classes: tea-home
 ---
 
 {{< include ../_includes/lang-switcher/home.zh-hant-hk.qmd >}}
+
+::::::: {.tea-start}
+
+```{=html}
+<div class="tea-intro">
+  <div>
+    <p class="tea-overline">喝茶指南</p>
+    <h1>從手上<span>這杯茶開始</span></h1>
+    <p>想沖好一杯茶，<span>還是想看懂茶葉包裝？</span></p>
+  </div>
+  <img src="../assets/tea-start.svg" width="280" height="225" alt="">
+</div>
+```
+
+:::::: {.tea-actions}
+
+[[01]{.tea-number aria-hidden=true} [[沖第一杯茶]{.tea-label} [直接看沖茶步驟。]{.tea-hint}]{.tea-copy}](tea-basics.qmd#你的第一杯){.tea-choice}
+
+<details id="fix-my-tea" class="tea-fix">
+<summary class="tea-choice"><span class="tea-number" aria-hidden="true">02</span><span class="tea-copy"><span class="tea-label">這杯茶可以怎樣改善？</span><span class="tea-hint">選出你留意到的情況。</span></span></summary>
+
+{{< include ../_includes/cup-fix.zh-hant-hk.qmd >}}
+
+[查看完整沖泡指南 →](tea-troubleshoot.qmd#症狀-旋鈕對照表){.tea-more}
+
+</details>
+
+[[03]{.tea-number aria-hidden=true} [[看懂茶葉標籤]{.tea-label} [分辨產地名稱和製茶方式。]{.tea-hint}]{.tea-copy}](tea-labels.qmd#怎樣讀一張茶標籤){.tea-choice}
+
+::::::
+
+```{=html}
+<h2 class="tea-beyond">再多認識一點茶</h2>
+```
+
+:::::: {.tea-explore}
+
+::::: {.tea-explore-side}
+
+<details id="compare-cups">
+<summary>比較兩杯茶</summary>
+
+1. 選一款包裝上建議浸泡數分鐘的茶。準備兩隻相近的杯，分別放入等量的同款茶葉，用同一壺水，保持水量和水溫相同。
+2. 按包裝建議的時間取出第一杯的茶隔，第二杯則多浸兩分鐘。先不加奶或糖。
+3. 待兩杯茶溫度相近、適合入口時，比較香氣、苦味和喝後口腔的乾澀感。下次你會選哪一種沖法？
+
+[打開品茶記錄表 →](modules/module-01/03-brewing.qmd#tea-tasting-sheet){.tea-more}
+
+</details>
+
+[瀏覽全部 20 節課](modules/index.qmd){.tea-direct}
+
+:::::
+
+::::: {.tea-explore-side}
+
+<details id="tea-games">
+<summary>玩個小遊戲</summary>
 
 <!-- interactive-pilot:start -->
 ::: {.tea-pilot-link}
@@ -32,10 +92,22 @@ lang: zh-Hant-HK
 比較茶歷史中的不同時刻，或為指定情境擺好茶桌。點選看看每個選擇背後的故事。
 
 [乘時光機看茶史 →](modules/module-03/01-trade-history.qmd#tea-time-machine) · [擺好茶席 →](modules/module-03/04-regional-scripts.qmd#set-the-tea-table)
-
-[參觀茶博物館 →](tea-museum.qmd) 每趟短參觀隨機探索三件展品，逐步發現十二個故事。
 :::
 <!-- cultural-games:end -->
+
+</details>
+
+[參觀茶博物館](tea-museum.qmd){.tea-direct}
+
+:::::
+
+::::::
+
+::: {.tea-reference-links}
+[杯量參考](cup-reference.qmd) · [詞彙表](glossary.qmd) · [讀懂茶研究](tea-reading-studies.qmd) · [參考文獻](bibliography.qmd)
+:::
+
+:::::::
 
 <!-- reader-guide:start -->
 ::: {.reader-guide}

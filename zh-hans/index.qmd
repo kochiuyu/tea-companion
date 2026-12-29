@@ -1,9 +1,69 @@
 ---
-title: "茶伴侣"
+pagetitle: "茶伴侣"
 lang: zh-Hans
+toc: false
+body-classes: tea-home
 ---
 
 {{< include ../_includes/lang-switcher/home.zh-hans.qmd >}}
+
+::::::: {.tea-start}
+
+```{=html}
+<div class="tea-intro">
+  <div>
+    <p class="tea-overline">喝茶指南</p>
+    <h1>从手上<span>这杯茶开始</span></h1>
+    <p>想泡好一杯茶，<span>还是想看懂茶叶包装？</span></p>
+  </div>
+  <img src="../assets/tea-start.svg" width="280" height="225" alt="">
+</div>
+```
+
+:::::: {.tea-actions}
+
+[[01]{.tea-number aria-hidden=true} [[泡第一杯茶]{.tea-label} [直接看泡茶步骤。]{.tea-hint}]{.tea-copy}](tea-basics.qmd#你的第一杯){.tea-choice}
+
+<details id="fix-my-tea" class="tea-fix">
+<summary class="tea-choice"><span class="tea-number" aria-hidden="true">02</span><span class="tea-copy"><span class="tea-label">这杯茶怎么改善？</span><span class="tea-hint">选出你注意到的情况。</span></span></summary>
+
+{{< include ../_includes/cup-fix.zh-hans.qmd >}}
+
+[查看完整冲泡指南 →](tea-troubleshoot.qmd#症状-旋钮对照表){.tea-more}
+
+</details>
+
+[[03]{.tea-number aria-hidden=true} [[看懂茶叶标签]{.tea-label} [分辨产地名称和制茶方式。]{.tea-hint}]{.tea-copy}](tea-labels.qmd#怎样读一张茶标签){.tea-choice}
+
+::::::
+
+```{=html}
+<h2 class="tea-beyond">再多了解一点茶</h2>
+```
+
+:::::: {.tea-explore}
+
+::::: {.tea-explore-side}
+
+<details id="compare-cups">
+<summary>比较两杯茶</summary>
+
+1. 选一款包装上建议浸泡几分钟的茶。准备两个相似的杯子，分别放入等量的同款茶叶，用同一壶水，保持水量和水温相同。
+2. 按包装建议的时间取出第一杯的滤网，第二杯则多泡两分钟。先不加奶或糖。
+3. 等两杯茶温度相近、适合入口时，比较香气、苦味和喝后口腔的干涩感。下次你会选哪种泡法？
+
+[打开品茶记录表 →](modules/module-01/03-brewing.qmd#tea-tasting-sheet){.tea-more}
+
+</details>
+
+[浏览全部 20 节课](modules/index.qmd){.tea-direct}
+
+:::::
+
+::::: {.tea-explore-side}
+
+<details id="tea-games">
+<summary>玩个小游戏</summary>
 
 <!-- interactive-pilot:start -->
 ::: {.tea-pilot-link}
@@ -32,10 +92,22 @@ lang: zh-Hans
 比较茶历史中的不同时刻，或为指定情境摆好茶桌。点选看看每个选择背后的故事。
 
 [乘时光机看茶史 →](modules/module-03/01-trade-history.qmd#tea-time-machine) · [摆好茶席 →](modules/module-03/04-regional-scripts.qmd#set-the-tea-table)
-
-[参观茶博物馆 →](tea-museum.qmd) 每趟短参观随机探索三件展品，逐步发现十二个故事。
 :::
 <!-- cultural-games:end -->
+
+</details>
+
+[参观茶博物馆](tea-museum.qmd){.tea-direct}
+
+:::::
+
+::::::
+
+::: {.tea-reference-links}
+[杯量参考](cup-reference.qmd) · [词汇表](glossary.qmd) · [读懂茶研究](tea-reading-studies.qmd) · [参考文献](bibliography.qmd)
+:::
+
+:::::::
 
 <!-- reader-guide:start -->
 ::: {.reader-guide}

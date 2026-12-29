@@ -1,7 +1,67 @@
 ---
-title: "Tea Companion"
+pagetitle: "Tea Companion"
+toc: false
+body-classes: tea-home
 ---
 {{< include _includes/lang-switcher/home.en.qmd >}}
+
+::::::: {.tea-start}
+
+```{=html}
+<div class="tea-intro">
+  <div>
+    <p class="tea-overline">A guide to tea</p>
+    <h1>Start with your cup.</h1>
+    <p>Have a mug, a packet or a question? Pick a place to begin.</p>
+  </div>
+  <img src="assets/tea-start.svg" width="280" height="225" alt="">
+</div>
+```
+
+:::::: {.tea-actions}
+
+[[01]{.tea-number aria-hidden=true} [[Brew my first cup]{.tea-label} [Go straight to the brewing steps.]{.tea-hint}]{.tea-copy}](tea-basics.qmd#your-first-mug){.tea-choice}
+
+<details id="fix-my-tea" class="tea-fix">
+<summary class="tea-choice"><span class="tea-number" aria-hidden="true">02</span><span class="tea-copy"><span class="tea-label">Fix my tea</span><span class="tea-hint">Choose what you noticed in the cup.</span></span></summary>
+
+{{< include _includes/cup-fix.en.qmd >}}
+
+[Full troubleshooting guide →](tea-troubleshoot.qmd#symptom-dial-map){.tea-more}
+
+</details>
+
+[[03]{.tea-number aria-hidden=true} [[Read a tea label]{.tea-label} [Tell a place name from a tea style.]{.tea-hint}]{.tea-copy}](tea-labels.qmd#how-to-read-a-tea-label){.tea-choice}
+
+::::::
+
+```{=html}
+<h2 class="tea-beyond">Beyond the kettle</h2>
+```
+
+:::::: {.tea-explore}
+
+::::: {.tea-explore-side}
+
+<details id="compare-cups">
+<summary>Compare two cups</summary>
+
+1. Choose tea with a suggested steep of a few minutes. Use two similar mugs, equal portions of the same tea and equal amounts of water from one kettle at the same temperature.
+2. Remove the first infuser at the packet time and the other two minutes later. Leave out milk and sugar for now.
+3. When both cups are comfortable to sip at similar temperatures, compare aroma, bitterness and the dry feeling after a sip. Which would you brew again?
+
+[Open the tasting sheet →](modules/module-01/03-brewing.qmd#tea-tasting-sheet){.tea-more}
+
+</details>
+
+[Browse 20 lessons](modules/index.qmd){.tea-direct}
+
+:::::
+
+::::: {.tea-explore-side}
+
+<details id="tea-games">
+<summary>Play a game</summary>
 
 <!-- interactive-pilot:start -->
 ::: {.tea-pilot-link}
@@ -30,10 +90,22 @@ Make a decision and inspect its rules, or spot what a fictional study forgot to 
 Compare moments from tea history, or set a tea table for a particular setting. Tap to explore the stories behind your choices.
 
 [Travel through tea history →](modules/module-03/01-trade-history.qmd#tea-time-machine) · [Set the Tea Table →](modules/module-03/04-regional-scripts.qmd#set-the-tea-table)
-
-[Visit the Tea Museum →](tea-museum.qmd) Explore three random displays per short visit, with twelve stories to discover.
 :::
 <!-- cultural-games:end -->
+
+</details>
+
+[Visit the museum](tea-museum.qmd){.tea-direct}
+
+:::::
+
+::::::
+
+::: {.tea-reference-links}
+[Cup reference](cup-reference.qmd) · [Glossary](glossary.qmd) · [Reading a tea study](tea-reading-studies.qmd) · [Bibliography](bibliography.qmd)
+:::
+
+:::::::
 
 ## A better cup. A more curious mind.
 
@@ -56,21 +128,21 @@ Start with the cup in front of you. Follow your curiosity from there.
 
 Meet the tea families, choose a simple setup, and brew a mug you can adjust to your taste.
 
-[Start with tea basics →](tea-basics.qmd)
+[Start with tea basics →](tea-basics.qmd#your-first-mug)
 :::
 ::: {.g-col-12 .g-col-md-4}
 ### Explore the science
 
 Try the same leaves with two steeping times. Discover what changes in the water—and what taste alone cannot tell you.
 
-[Try the brewing lesson →](modules/module-01/03-brewing.qmd)
+[Try the brewing lesson →](modules/module-01/03-brewing.qmd#try-it-two-cups-one-change)
 :::
 ::: {.g-col-12 .g-col-md-4}
 ### Understand a tea label
 
 Make sense of names on a shelf or café menu, from tea styles and origins to grades and equipment.
 
-[Decode a tea label →](tea-labels.qmd)
+[Decode a tea label →](tea-labels.qmd#how-to-read-a-tea-label)
 :::
 ::::
 
