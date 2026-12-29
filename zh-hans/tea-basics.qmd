@@ -5,6 +5,8 @@ lang: zh-Hans
 
 {{< include ../_includes/lang-switcher/tea-basics.zh-hans.qmd >}}
 
+[直接看第一杯的冲泡步骤 ↓](#你的第一杯){.tea-jump}
+
 <!-- reader-guide:start -->
 ::: {.reader-guide}
 **从一个问题开始**
@@ -102,6 +104,8 @@ lang: zh-Hans
 </figure>
 ```
 <!-- lesson-illustration:first-mug:end -->
+
+先按包装上建议的时间和水温冲泡。时间一到，就取出茶包或滤掉茶叶。
 
 本站说的一只普通家用杯，大约是 **2 克**干叶——一包茶，或一小匙——配大约 **250 毫升**热水。这就是 [杯量参考](cup-reference.qmd) 谈毫克时用的日常基准。[^6]
 

@@ -163,6 +163,13 @@
     }
 
     function rewriteAnchor(a) {
+      // The site name and the Home menu item share a URL, but not a label.
+      if (a.classList.contains("navbar-brand")) {
+        a.setAttribute("href", locUrl("index.html"));
+        var title = a.querySelector(".navbar-title") || a;
+        title.textContent = isHant ? "茶伴侶" : "茶伴侣";
+        return;
+      }
       var href = a.getAttribute("href");
       if (!href || href === "#" || href.indexOf("mailto:") === 0) return;
 

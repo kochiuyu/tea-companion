@@ -1,0 +1,20 @@
+```{=html}
+<div class="tea-symptoms">
+<details id="cup-bitter" name="tea-symptom">
+  <summary>太苦</summary>
+  <p>下一杯试着缩短浸泡时间。茶叶用量、水量和水温都保持不变，尝过后再决定要不要调整。</p>
+</details>
+<details id="cup-weak" name="tea-symptom">
+  <summary>太淡</summary>
+  <p>试着多泡一会儿。茶叶用量、水量和水温都保持不变，再比较味道。</p>
+</details>
+<details id="cup-cloudy" name="tea-symptom">
+  <summary>茶汤浑浊</summary>
+  <p>看看有没有细碎的茶叶。如果有，让茶末沉淀或把它滤掉。单看茶汤是否浑浊，无法判断茶叶等级。</p>
+</details>
+<details id="cup-second" name="tea-symptom">
+  <summary>第二泡味道不同</summary>
+  <p>用同一批茶叶再泡，记下香气或味道有什么变化。即使浸泡时间相同，第二泡的滋味也可能不同。</p>
+</details>
+</div>
+```

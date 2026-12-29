@@ -4,6 +4,8 @@ title: "Section 3 · What brewing actually does"
 
 {{< include ../../_includes/lang-switcher/module-01-brewing.en.qmd >}}
 
+[Compare two steeping times ↓](#try-it-two-cups-one-change){.tea-jump}
+
 <!-- interactive-pilot:start -->
 ## Two teas. One guess. {#two-cup-lab}
 
@@ -55,12 +57,24 @@ For this comparison, use a tea whose packet gives a steeping time of a few minut
 
 Use a few words, not a professional tasting vocabulary:
 
+::: {#tea-tasting-sheet .tea-tasting data-save="Download notes"}
+
+**Record your two cups**
+
+```{=html}
+<p class="tea-tasting-note" hidden>Type in the spaces below. Download your notes before leaving this page or switching languages.</p>
+```
+
 | Notice | Cup A: packet time | Cup B: two minutes longer |
 | --- | --- | --- |
 | Aroma: what does it remind you of? | | |
 | Bitterness: mild, moderate, or strong? | | |
 | Drying feeling after a sip: slight or pronounced? | | |
 | Which would you choose to drink again, and why? | | |
+
+[Review the steps ↑](#try-it-two-cups-one-change)
+
+:::
 
 **Bitterness is a taste; astringency is the drying or puckering sensation.** Try recording them separately. You might prefer the longer steep, prefer the shorter one, or find little difference. All three are useful observations.
 
